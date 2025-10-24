@@ -1,38 +1,330 @@
-.App {
+/* ---------- Color Variables ---------- */
+:root {
+  --primary-color: #2196f3;
+  --secondary-color: #2ecc71;
+  --accent-color: #ffeb3b;
+  --light-bg: #f7f9fc;
+  --dark-text: #212529;
+  --shadow: rgba(0, 0, 0, 0.15);
+}
+
+/* ---------- Global Styles ---------- */
+body {
+  font-family: 'Poppins', sans-serif;
+  background: var(--light-bg);
+  color: var(--dark-text);
+  margin: 0;
+  padding: 0;
+  scroll-behavior: smooth;
+}
+
+.container {
+  width: 90%;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+/* ---------- Navbar ---------- */
+.navbar {
+  background: linear-gradient(90deg, var(--primary-color), var(--secondary-color));
+  padding: 12px 30px;
+  box-shadow: 0 3px 10px var(--shadow);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.navbar-brand span {
+  color: var(--accent-color);
+  font-size: 1.5rem;
+  letter-spacing: 0.5px;
+}
+
+.nav-link {
+  color: white !important;
+  font-weight: 500;
+  margin-left: 15px;
+  transition: all 0.3s ease;
+}
+
+.nav-link:hover {
+  color: var(--accent-color) !important;
+  transform: scale(1.1);
+}
+
+/* ---------- Home Section ---------- */
+#home {
+  background: linear-gradient(135deg, #e3f2fd, #d9fdd3, #fff9c4);
+  text-align: center;
+  padding: 100px 20px;
+  border-radius: 12px;
+  box-shadow: 0 4px 25px var(--shadow);
+  margin-top: 90px;
+}
+
+#home h2 {
+  color: var(--primary-color);
+  font-weight: 700;
+  margin-bottom: 15px;
+  text-shadow: 1px 1px 2px #ccc;
+}
+
+#home p {
+  color: #444;
+  font-size: 1.15rem;
+}
+
+/* ---------- Admission Section ---------- */
+#admission {
+  background: #fffef5;
+  border-radius: 20px;
+  box-shadow: 0 6px 25px var(--shadow);
+  padding: 60px 20px;
+  margin-top: 60px;
+  border-top: 6px solid var(--accent-color);
+}
+
+#admission h2 {
+  color: var(--secondary-color);
+  font-weight: 700;
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+#admission form {
+  border: 2px solid var(--accent-color);
+  border-radius: 15px;
+  padding: 30px;
+  background: linear-gradient(145deg, #fff9e6, #ffffff);
+  box-shadow: inset 0 0 8px rgba(255, 235, 59, 0.3);
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+input, textarea, select {
+  width: 100%;
+  padding: 10px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  font-size: 1rem;
+}
+
+textarea {
+  resize: vertical;
+}
+
+.btn-submit {
+  background: linear-gradient(90deg, var(--secondary-color), var(--primary-color));
+  border: none;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+  transition: 0.3s;
+  box-shadow: 0 4px 10px var(--shadow);
+  color: white;
+  padding: 10px 20px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.btn-submit:hover {
+  background: var(--accent-color);
+  color: #000;
+  transform: scale(1.05);
+  box-shadow: 0 6px 15px var(--shadow);
+}
+
+.ack-message {
+  text-align: center;
+  margin-top: 25px;
+  padding: 15px;
+  background: #e8f5e9;
+  border-left: 6px solid var(--secondary-color);
+  border-radius: 10px;
+  font-weight: 500;
+  color: #2e7d32;
+}
+
+/* ---------- Faculty Section ---------- */
+#faculty {
+  background: linear-gradient(135deg, #d4f1f9, #eafbea);
+  padding: 70px 20px;
+  border-radius: 12px;
+  box-shadow: 0 5px 20px var(--shadow);
+}
+
+#faculty h2 {
+  color: var(--primary-color);
+  font-weight: 700;
+  margin-bottom: 30px;
   text-align: center;
 }
 
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
+.faculty-grid {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 30px;
 }
 
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
+.faculty-card {
+  border: none;
+  border-radius: 15px;
+  overflow: hidden;
+  background: #ffffff;
+  box-shadow: 0 6px 15px var(--shadow);
+  transition: all 0.4s ease-in-out;
+  padding: 15px;
+  text-align: center;
+  width: 200px;
 }
 
-.App-header {
-  background-color: #282c34;
-  min-height: 100vh;
+.faculty-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.25);
+}
+
+.faculty-card img {
+  width: 100%;
+  height: auto;
+  border-radius: 50%;
+  margin-bottom: 10px;
+}
+
+/* ---------- Vision Section ---------- */
+#vision {
+  background: linear-gradient(90deg, var(--primary-color), var(--secondary-color));
+  color: white;
+  padding: 80px 40px;
+  text-align: center;
+}
+
+#vision h1 {
+  color: var(--accent-color);
+  font-weight: 700;
+  margin-bottom: 20px;
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.2);
+}
+
+/* ---------- Subjects Section ---------- */
+#subjects {
+  background: linear-gradient(135deg, #fffde7, #e3fdfd);
+  padding: 60px 20px;
+  border-radius: 15px;
+  box-shadow: 0 5px 20px var(--shadow);
+}
+
+#subjects h2 {
+  color: var(--primary-color);
+  font-weight: 700;
+  margin-bottom: 30px;
+  text-align: center;
+}
+
+.table {
+  width: 100%;
+  border-collapse: collapse;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 4px 15px var(--shadow);
+}
+
+.table thead {
+  background: linear-gradient(90deg, var(--primary-color), var(--secondary-color));
+  color: white;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+}
+
+.table-striped > tbody > tr:nth-of-type(odd) {
+  background: #f9fff3;
+}
+
+.table-striped > tbody > tr:nth-of-type(even) {
+  background: #ffffff;
+}
+
+.table td, .table th {
+  padding: 15px;
+  text-align: center;
+  border: 1px solid #c8e6c9;
+  font-size: 1rem;
+}
+
+.table tbody tr:hover {
+  background: var(--accent-color);
+  color: #000;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+/* ---------- Contact Section ---------- */
+#contact {
+  background: linear-gradient(135deg, #e8f5e9, #fff9c4);
+  padding: 60px 20px;
+  border-radius: 15px;
+  box-shadow: 0 5px 15px var(--shadow);
+}
+
+#contact h2 {
+  color: var(--secondary-color);
+  font-weight: 700;
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+#contact form {
   display: flex;
   flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  font-size: calc(10px + 2vmin);
+  gap: 15px;
+}
+
+/* ---------- Footer ---------- */
+footer {
+  background: linear-gradient(90deg, var(--secondary-color), var(--primary-color));
   color: white;
+  padding: 50px 20px;
+  text-align: center;
 }
 
-.App-link {
-  color: #61dafb;
+footer a {
+  color: var(--accent-color);
+  text-decoration: none;
+  font-weight: 600;
+  transition: 0.3s;
 }
 
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
+footer a:hover {
+  color: #fff;
+  text-decoration: underline;
+}
+
+/* ---------- Section Hover Animation ---------- */
+section {
+  transition: transform 0.4s ease, box-shadow 0.4s ease;
+}
+
+section:hover {
+  transform: scale(1.01);
+  box-shadow: 0 8px 20px var(--shadow);
+}
+
+/* ---------- Responsive Design ---------- */
+@media (max-width: 768px) {
+  .navbar-brand span {
+    font-size: 1.2rem;
   }
-  to {
-    transform: rotate(360deg);
+
+  #home h2 {
+    font-size: 1.6rem;
+  }
+
+  .faculty-card {
+    width: 100% !important;
+    margin-bottom: 20px;
+  }
+
+  #admission form, #contact form {
+    width: 100%;
   }
 }
