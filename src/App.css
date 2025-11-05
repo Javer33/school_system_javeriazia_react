@@ -309,6 +309,126 @@ section:hover {
   box-shadow: 0 8px 20px var(--shadow);
 }
 
+/* ---------- Login Page ---------- */
+.login-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  background: linear-gradient(135deg, #e3f2fd, #f9fbe7);
+}
+
+.login-box {
+  background: #ffffff;
+  padding: 40px 30px;
+  border-radius: 15px;
+  box-shadow: 0 8px 20px var(--shadow);
+  text-align: center;
+  width: 350px;
+}
+
+.login-box h2 {
+  color: var(--primary-color);
+  font-weight: 700;
+  margin-bottom: 25px;
+}
+
+.login-box input {
+  width: 100%;
+  padding: 10px;
+  margin: 10px 0;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  font-size: 1rem;
+}
+
+.login-btn {
+  background: linear-gradient(90deg, var(--secondary-color), var(--primary-color));
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: 0.3s;
+  width: 100%;
+}
+
+.login-btn:hover {
+  background: var(--accent-color);
+  color: #000;
+  transform: scale(1.05);
+}
+
+/* ---------- Dashboard Page ---------- */
+.dashboard-container {
+  padding: 40px;
+  background: #f7f9fc;
+  min-height: 100vh;
+}
+
+.dashboard-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: linear-gradient(90deg, var(--primary-color), var(--secondary-color));
+  color: white;
+  padding: 15px 25px;
+  border-radius: 10px;
+  margin-bottom: 30px;
+  box-shadow: 0 5px 15px var(--shadow);
+}
+
+.dashboard-header h2 {
+  margin: 0;
+}
+
+.dashboard-cards {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-around;
+  gap: 20px;
+}
+
+.dashboard-card {
+  background: white;
+  border-radius: 15px;
+  padding: 25px;
+  box-shadow: 0 5px 20px var(--shadow);
+  width: 250px;
+  text-align: center;
+  transition: 0.3s ease;
+}
+
+.dashboard-card:hover {
+  transform: translateY(-10px);
+}
+
+.dashboard-card h3 {
+  color: var(--primary-color);
+  font-size: 1.4rem;
+}
+
+.dashboard-card p {
+  font-size: 1.2rem;
+  color: var(--secondary-color);
+  font-weight: 600;
+}
+
+/* ---------- Scrollbar Style ---------- */
+::-webkit-scrollbar {
+  width: 10px;
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--primary-color);
+  border-radius: 5px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--secondary-color);
+}
+
 /* ---------- Responsive Design ---------- */
 @media (max-width: 768px) {
   .navbar-brand span {
@@ -324,7 +444,102 @@ section:hover {
     margin-bottom: 20px;
   }
 
-  #admission form, #contact form {
+  #admission form,
+  #contact form {
     width: 100%;
   }
+}
+.navbar {
+  background-color: #004080;
+  color: white;
+  padding: 10px 30px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+}
+
+.nav-links a {
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+}
+.login-container {
+  text-align: center;
+  padding: 50px;
+}
+
+.login-container input {
+  display: block;
+  margin: 10px auto;
+  padding: 10px;
+  width: 250px;
+}
+
+.login-container button {
+  padding: 10px 20px;
+  background-color: #004080;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+
+.dashboard-container {
+  padding: 30px;
+  text-align: center;
+}
+
+.dashboard-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 30px;
+}
+
+.dashboard-cards {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+
+.dashboard-card {
+  background-color: #f0f8ff;
+  padding: 20px;
+  border-radius: 10px;
+  width: 200px;
+  box-shadow: 0px 0px 10px #ccc;
+}
+.vision-section, .subjects-section {
+  padding: 40px;
+  text-align: center;
+}
+
+.subjects-section ul {
+  list-style: none;
+  padding: 0;
+}
+
+.subjects-section li {
+  margin: 8px 0;
+  font-size: 18px;
+}  
+.logo-img {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+}
+
+.logo-text {
+  font-size: 20px;
+}
+
+.navbar-left {
+  display: flex;
+  align-items: center;
+  gap: 10px;
 }

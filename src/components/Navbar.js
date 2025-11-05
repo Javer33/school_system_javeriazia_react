@@ -1,31 +1,27 @@
 import React from "react";
-import Logo from "../images/logo.jpeg";
+import { Link } from "react-router-dom";
+import logo from "../images/logo.jpeg"; // Correct path for image inside src/images
 
 function Navbar() {
   return (
-    <nav className="navbar navbar-expand-sm bg-dark navbar-dark shadow-sm fixed-top">
-      <a className="navbar-brand d-flex align-items-center" href="#home">
-        <img src={Logo} alt="Logo" width="50" height="50" className="me-2" />
-        <span className="fw-bold">Bright Future School</span>
-      </a>
-      <button
-        className="navbar-toggler"
-        type="button"
-        data-bs-toggle="collapse"
-        data-bs-target="#navbarMenu"
-      >
-        <span className="navbar-toggler-icon"></span>
-      </button>
-      <div className="collapse navbar-collapse" id="navbarMenu">
-        <ul className="navbar-nav ms-auto">
-          <li className="nav-item"><a className="nav-link" href="#home">Home</a></li>
-          <li className="nav-item"><a className="nav-link" href="#admission">Admission</a></li>
-          <li className="nav-item"><a className="nav-link" href="#faculty">Faculty</a></li>
-          <li className="nav-item"><a className="nav-link" href="#vision">Vision</a></li>
-          <li className="nav-item"><a className="nav-link" href="#subjects">Subjects</a></li>
-          <li className="nav-item"><a className="nav-link" href="#contact">Contact</a></li>
-        </ul>
+    <nav className="navbar">
+      <div className="navbar-left">
+        <img src={logo} alt="School Logo" className="logo-img" />  {/* Use imported image */}
+        <h1 className="logo-text">
+          <span className="bright">Bright Future</span>{" "}
+          <span className="school">School</span>
+        </h1>
       </div>
+
+      <ul className="nav-links">
+        <li><Link to="/">Home</Link></li>
+        <li><Link to="/our-vision">Our Vision</Link></li>
+        <li><Link to="/subjects">Subjects</Link></li>
+        <li><Link to="/faculty">Faculty</Link></li>
+        <li><Link to="/admission">Admission</Link></li>
+        <li><Link to="/contact">Contact</Link></li>
+        <li><Link to="/login">Login</Link></li>
+      </ul>
     </nav>
   );
 }
